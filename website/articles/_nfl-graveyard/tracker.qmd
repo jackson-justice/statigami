@@ -14,7 +14,8 @@
 <option value="8">Week 8</option>
 <option value="9">Week 9</option>
 <option value="10">Week 10</option>
-<option value="11" selected>Week 11</option>
+<option value="11">Week 11</option>
+<option value="12" selected>Week 12</option>
 </select>
 </div>
 ```
@@ -1134,7 +1135,7 @@ Share of team-seasons 1966-2025 with the same losses after the same number of ga
 
 :::
 
-::: {#week-11 .sg-week .is-active}
+::: {#week-11 .sg-week}
 
 ### After week 11 {.unlisted}
 
@@ -1251,6 +1252,128 @@ Share of team-seasons 1966-2025 with the same losses after the same number of ga
 | 3-7 | Falcons, Saints, Eagles and Buccaneers | 0% | 1.0% |
 | 3-8 | Cardinals, Colts and Jets | 0% | 0% |
 | 1-9 | Chargers, Dolphins and Titans | 0% | 0% |
+
+Share of team-seasons 1966-2025 with the same losses after the same number of games that won the Super Bowl or made the playoffs, smoothed so the odds never rise with more losses (ties count as half a loss).
+:::
+
+:::
+
+::: {#week-12 .sg-week .is-active}
+
+### After week 12 {.unlisted}
+
+18 on the Championship Path, 6 on the Playoff Path, 8 in the Graveyard. Games through Mon, Nov 30.
+
+```{=html}
+<div class="sg-tiers">
+<section class="sg-tier sg-tier-1">
+<div class="sg-tier-head">
+<h3>Championship Path</h3>
+<span class="sg-tier-count">18 teams</span>
+<span class="sg-tier-rule">no more losses than any eventual champion had at this point</span>
+</div>
+<ul class="sg-tier-teams">
+<li><img src="figures/nfl-graveyard/logos/BUF.png" alt="Buffalo Bills" width="56" height="56" loading="lazy"><span class="sg-tier-rec">10-1</span></li>
+<li><img src="figures/nfl-graveyard/logos/SF.png" alt="San Francisco 49ers" width="56" height="56" loading="lazy"><span class="sg-tier-rec">10-1</span></li>
+<li><img src="figures/nfl-graveyard/logos/CHI.png" alt="Chicago Bears" width="56" height="56" loading="lazy"><span class="sg-tier-rec">9-2</span></li>
+<li><img src="figures/nfl-graveyard/logos/CIN.png" alt="Cincinnati Bengals" width="56" height="56" loading="lazy"><span class="sg-tier-rec">8-3</span></li>
+<li><img src="figures/nfl-graveyard/logos/DEN.png" alt="Denver Broncos" width="56" height="56" loading="lazy"><span class="sg-tier-rec">8-3</span></li>
+<li><img src="figures/nfl-graveyard/logos/DET.png" alt="Detroit Lions" width="56" height="56" loading="lazy"><span class="sg-tier-rec">8-3</span></li>
+<li><img src="figures/nfl-graveyard/logos/JAX.png" alt="Jacksonville Jaguars" width="56" height="56" loading="lazy"><span class="sg-tier-rec">8-3</span></li>
+<li><img src="figures/nfl-graveyard/logos/KC.png" alt="Kansas City Chiefs" width="56" height="56" loading="lazy"><span class="sg-tier-rec">8-3</span></li>
+<li><img src="figures/nfl-graveyard/logos/MIN.png" alt="Minnesota Vikings" width="56" height="56" loading="lazy"><span class="sg-tier-rec">8-3</span></li>
+<li><img src="figures/nfl-graveyard/logos/NYG.png" alt="New York Giants" width="56" height="56" loading="lazy"><span class="sg-tier-rec">7-3-1</span></li>
+<li><img src="figures/nfl-graveyard/logos/LA.png" alt="Los Angeles Rams" width="56" height="56" loading="lazy"><span class="sg-tier-rec">7-4</span></li>
+<li><img src="figures/nfl-graveyard/logos/PIT.png" alt="Pittsburgh Steelers" width="56" height="56" loading="lazy"><span class="sg-tier-rec">7-4</span></li>
+<li><img src="figures/nfl-graveyard/logos/CAR.png" alt="Carolina Panthers" width="56" height="56" loading="lazy"><span class="sg-tier-rec">6-5</span></li>
+<li><img src="figures/nfl-graveyard/logos/CLE.png" alt="Cleveland Browns" width="56" height="56" loading="lazy"><span class="sg-tier-rec">6-5</span></li>
+<li><img src="figures/nfl-graveyard/logos/GB.png" alt="Green Bay Packers" width="56" height="56" loading="lazy"><span class="sg-tier-rec">6-5</span></li>
+<li><img src="figures/nfl-graveyard/logos/NE.png" alt="New England Patriots" width="56" height="56" loading="lazy"><span class="sg-tier-rec">6-5</span></li>
+<li><img src="figures/nfl-graveyard/logos/SEA.png" alt="Seattle Seahawks" width="56" height="56" loading="lazy"><span class="sg-tier-rec">6-5</span></li>
+<li><img src="figures/nfl-graveyard/logos/WAS.png" alt="Washington Commanders" width="56" height="56" loading="lazy"><span class="sg-tier-rec">5-5-1</span></li>
+</ul>
+</section>
+<section class="sg-tier sg-tier-2">
+<div class="sg-tier-head">
+<h3>Playoff Path</h3>
+<span class="sg-tier-count">6 teams</span>
+<span class="sg-tier-rule">more than any champion, but no more than some playoff team</span>
+</div>
+<ul class="sg-tier-teams">
+<li><img src="figures/nfl-graveyard/logos/HOU.png" alt="Houston Texans" width="56" height="56" loading="lazy"><span class="sg-tier-rec">5-6</span></li>
+<li><img src="figures/nfl-graveyard/logos/DAL.png" alt="Dallas Cowboys" width="56" height="56" loading="lazy"><span class="sg-tier-rec">5-7</span></li>
+<li><img src="figures/nfl-graveyard/logos/LV.png" alt="Las Vegas Raiders" width="56" height="56" loading="lazy"><span class="sg-tier-rec">5-7</span></li>
+<li><img src="figures/nfl-graveyard/logos/PHI.png" alt="Philadelphia Eagles" width="56" height="56" loading="lazy"><span class="sg-tier-rec">4-7</span></li>
+<li><img src="figures/nfl-graveyard/logos/BAL.png" alt="Baltimore Ravens" width="56" height="56" loading="lazy"><span class="sg-tier-rec">4-8</span></li>
+<li><img src="figures/nfl-graveyard/logos/NYJ.png" alt="New York Jets" width="56" height="56" loading="lazy"><span class="sg-tier-rec">4-8<span class="sg-tier-mark" title="Has been in the Graveyard this season" aria-hidden="true">&dagger;</span><span class="visually-hidden"> (has been in the graveyard this season)</span></span><svg class="sg-move sg-move-up sg-move-solid" viewBox="0 0 12 10" role="img" aria-label="Out of the Graveyard this week"><title>Out of the Graveyard this week</title><path d="M6 1.5 11 8.5H1Z"/></svg></li>
+</ul>
+</section>
+<section class="sg-tier sg-tier-3">
+<div class="sg-tier-head">
+<h3>Graveyard</h3>
+<span class="sg-tier-count">8 teams</span>
+<span class="sg-tier-rule">more losses than any playoff team has ever had at this point</span>
+</div>
+<ul class="sg-tier-teams">
+<li><img src="figures/nfl-graveyard/logos/ATL.png" alt="Atlanta Falcons" width="56" height="56" loading="lazy"><span class="sg-tier-rec">3-8<span class="sg-tier-mark" title="Has been in the Graveyard this season" aria-hidden="true">&dagger;</span><span class="visually-hidden"> (has been in the graveyard this season)</span></span><svg class="sg-move sg-move-down sg-move-solid" viewBox="0 0 12 10" role="img" aria-label="Into the Graveyard this week"><title>Into the Graveyard this week</title><path d="M1 1.5h10L6 8.5Z"/></svg></li>
+<li><img src="figures/nfl-graveyard/logos/NO.png" alt="New Orleans Saints" width="56" height="56" loading="lazy"><span class="sg-tier-rec">3-8<span class="sg-tier-mark" title="Has been in the Graveyard this season" aria-hidden="true">&dagger;</span><span class="visually-hidden"> (has been in the graveyard this season)</span></span><svg class="sg-move sg-move-down sg-move-solid" viewBox="0 0 12 10" role="img" aria-label="Into the Graveyard this week"><title>Into the Graveyard this week</title><path d="M1 1.5h10L6 8.5Z"/></svg></li>
+<li><img src="figures/nfl-graveyard/logos/TB.png" alt="Tampa Bay Buccaneers" width="56" height="56" loading="lazy"><span class="sg-tier-rec">3-8<span class="sg-tier-mark" title="Has been in the Graveyard this season" aria-hidden="true">&dagger;</span><span class="visually-hidden"> (has been in the graveyard this season)</span></span><svg class="sg-move sg-move-down sg-move-solid" viewBox="0 0 12 10" role="img" aria-label="Into the Graveyard this week"><title>Into the Graveyard this week</title><path d="M1 1.5h10L6 8.5Z"/></svg></li>
+<li><img src="figures/nfl-graveyard/logos/ARI.png" alt="Arizona Cardinals" width="56" height="56" loading="lazy"><span class="sg-tier-rec">3-9<span class="sg-tier-mark" title="Has been in the Graveyard this season" aria-hidden="true">&dagger;</span><span class="visually-hidden"> (has been in the graveyard this season)</span></span></li>
+<li><img src="figures/nfl-graveyard/logos/IND.png" alt="Indianapolis Colts" width="56" height="56" loading="lazy"><span class="sg-tier-rec">3-9<span class="sg-tier-mark" title="Has been in the Graveyard this season" aria-hidden="true">&dagger;</span><span class="visually-hidden"> (has been in the graveyard this season)</span></span></li>
+<li><img src="figures/nfl-graveyard/logos/LAC.png" alt="Los Angeles Chargers" width="56" height="56" loading="lazy"><span class="sg-tier-rec">1-10<span class="sg-tier-mark" title="Has been in the Graveyard this season" aria-hidden="true">&dagger;</span><span class="visually-hidden"> (has been in the graveyard this season)</span></span></li>
+<li><img src="figures/nfl-graveyard/logos/MIA.png" alt="Miami Dolphins" width="56" height="56" loading="lazy"><span class="sg-tier-rec">1-10<span class="sg-tier-mark" title="Has been in the Graveyard this season" aria-hidden="true">&dagger;</span><span class="visually-hidden"> (has been in the graveyard this season)</span></span></li>
+<li><img src="figures/nfl-graveyard/logos/TEN.png" alt="Tennessee Titans" width="56" height="56" loading="lazy"><span class="sg-tier-rec">1-10<span class="sg-tier-mark" title="Has been in the Graveyard this season" aria-hidden="true">&dagger;</span><span class="visually-hidden"> (has been in the graveyard this season)</span></span></li>
+</ul>
+</section>
+</div>
+```
+
+#### What moved {.unlisted}
+
+- **Into the Graveyard:** the Falcons (3-8, after losing at the Vikings), Saints (3-8, after losing at the Bengals) and Buccaneers (3-8, after losing to the Panthers).
+- **Out of the Graveyard:** the Jets at 4-8. The playoff floor steps up to eight losses at twelve games (2008 SD, 2014 CAR, 2022 JAX all made it from there), so this is a return to the Playoff Path, not a comeback: no team that has entered the Graveyard has ever made the playoffs.
+- **The Chargers, 1-10:** three losses past the playoff floor of seven after eleven games, week 8 in the Graveyard. 46 teams since 1966 have started 1-10; the best of them finished 6-10 and none made the playoffs.
+- **The Dolphins, 1-10:** three losses past the playoff floor of seven after eleven games, week 4 in the Graveyard. 46 teams since 1966 have started 1-10; the best of them finished 6-10 and none made the playoffs.
+- **The Titans, 1-10:** three losses past the playoff floor of seven after eleven games, week 5 in the Graveyard. 46 teams since 1966 have started 1-10; the best of them finished 6-10 and none made the playoffs.
+- **The Cardinals, 3-9:** one loss past the playoff floor of eight after twelve games, week 2 in the Graveyard. 133 teams since 1966 have started 3-9; the best of them finished 7-9 and none made the playoffs.
+- **The Falcons, 3-8:** one loss past the playoff floor of seven after eleven games, week 1 in the Graveyard. 157 teams since 1966 have started 3-8; the best of them finished 7-9 and none made the playoffs.
+- **The Colts, 3-9:** one loss past the playoff floor of eight after twelve games, week 2 in the Graveyard. 133 teams since 1966 have started 3-9; the best of them finished 7-9 and none made the playoffs.
+- **The Saints, 3-8:** one loss past the playoff floor of seven after eleven games, week 1 in the Graveyard. 157 teams since 1966 have started 3-8; the best of them finished 7-9 and none made the playoffs.
+- **The Buccaneers, 3-8:** one loss past the playoff floor of seven after eleven games, week 1 in the Graveyard. 157 teams since 1966 have started 3-8; the best of them finished 7-9 and none made the playoffs.
+- **On the playoff floor:** the Ravens and Jets at 4-8, the most losses any playoff team has had after twelve games (2008 SD, 2014 CAR, 2022 JAX). One more loss is the Graveyard.
+
+#### My take {.unlisted}
+
+{{< include _nfl-graveyard/stories/week12.qmd >}}
+
+#### At stake in week 13 {.unlisted}
+
+- **Lions at Falcons** (Sun, Dec 6): A win lifts the Falcons out of the Graveyard.
+- **Packers at Saints** (Sun, Dec 6): A win lifts the Saints out of the Graveyard.
+- **Chargers at Buccaneers** (Sun, Dec 6): A win lifts the Buccaneers out of the Graveyard; nothing can get the Chargers out this week.
+- **Commanders at Titans** (Sun, Dec 6): Nothing can get the Titans out this week.
+- **Eagles at Cardinals** (Sun, Dec 6): Nothing can get the Cardinals out this week (the earliest exit is game 15, and only by winning every game until then).
+- **Dolphins at Broncos** (Sun, Dec 6): Nothing can get the Dolphins out this week.
+- **Texans at Steelers** (Sun, Dec 6): A win puts the Texans back on the Championship Path.
+- **On a bye:** Ravens, Colts, Raiders and Jets. A tier can't change on a bye.
+
+::: {.callout-note collapse="true" title="Title and playoff odds by record, after week 12"}
+| Record | Teams | Title | Playoffs |
+|:-------|:------|------:|---------:|
+| 10-1 | Bills and 49ers | 19% | 98% |
+| 9-2 | Bears | 19% | 97% |
+| 8-3 | Bengals, Broncos, Lions, Jaguars, Chiefs and Vikings | 7% | 87% |
+| 7-3-1 | Giants | 3% | 74% |
+| 7-4 | Rams and Steelers | 3% | 67% |
+| 6-5 | Panthers, Browns, Packers, Patriots and Seahawks | 1% | 38% |
+| 5-5-1 | Commanders | 0% | 21% |
+| 5-6 | Texans | 0% | 14% |
+| 5-7 | Cowboys and Raiders | 0% | 5% |
+| 4-7 | Eagles | 0% | 3% |
+| 4-8 | Ravens and Jets | 0% | 1% |
+| 3-8 | Falcons, Saints and Buccaneers | 0% | 0% |
+| 3-9 | Cardinals and Colts | 0% | 0% |
+| 1-10 | Chargers, Dolphins and Titans | 0% | 0% |
 
 Share of team-seasons 1966-2025 with the same losses after the same number of games that won the Super Bowl or made the playoffs, smoothed so the odds never rise with more losses (ties count as half a loss).
 :::

@@ -10,7 +10,7 @@ The project started from a common claim: *roughly 60% of Super Bowl winners star
 
 This folder was called `nfl-championship-trajectories` until November 2026.
 
-## Weekly plan (every Tuesday)
+## Weekly plan (every Tuesday) {#weekly-plan-every-tuesday}
 
 During the season, after Monday Night Football. Work from the repo root.
 
@@ -272,7 +272,7 @@ source("nfl-graveyard/graveyard_tiers.R")   # current-season tiers
 
 Requires `tidyverse`. The figures also need `ragg`, `systemfonts` and `rsvg` for the brand fonts and logo (see `brand/README.md`).
 
-## Weekly update
+## Weekly update {#weekly-update}
 
 Every Tuesday during the season, after Monday Night Football:
 

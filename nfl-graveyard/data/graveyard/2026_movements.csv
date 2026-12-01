@@ -75,3 +75,11 @@ season,week,team,baseline,games_played,record,outcome,losses,from_tier,to_tier,m
 2026,11,IND,modern,11,3-8,L,8,Playoff Path,Graveyard,entered Graveyard,loss,5,7
 2026,11,WAS,full,10,4-5-1,W,5,Playoff Path,Championship Path,up to Championship Path,threshold stepped up,5,7
 2026,11,WAS,modern,10,4-5-1,W,5,Playoff Path,Championship Path,up to Championship Path,threshold stepped up,5,7
+2026,12,ATL,full,11,3-8,L,8,Playoff Path,Graveyard,entered Graveyard,loss,5,7
+2026,12,ATL,modern,11,3-8,L,8,Playoff Path,Graveyard,entered Graveyard,loss,5,7
+2026,12,NO,full,11,3-8,L,8,Playoff Path,Graveyard,entered Graveyard,loss,5,7
+2026,12,NO,modern,11,3-8,L,8,Playoff Path,Graveyard,entered Graveyard,loss,5,7
+2026,12,NYJ,full,12,4-8,W,8,Graveyard,Playoff Path,left Graveyard,threshold stepped up,6,8
+2026,12,NYJ,modern,12,4-8,W,8,Graveyard,Playoff Path,left Graveyard,threshold stepped up,6,8
+2026,12,TB,full,11,3-8,L,8,Playoff Path,Graveyard,entered Graveyard,loss,5,7
+2026,12,TB,modern,11,3-8,L,8,Playoff Path,Graveyard,entered Graveyard,loss,5,7
