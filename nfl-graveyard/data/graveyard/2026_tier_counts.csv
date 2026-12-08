@@ -11,6 +11,7 @@ season,week,baseline,championship_path,playoff_path,graveyard
 2026,10,full,16,12,4
 2026,11,full,18,8,6
 2026,12,full,18,6,8
+2026,13,full,18,7,7
 2026,1,modern,32,0,0
 2026,2,modern,32,0,0
 2026,3,modern,27,5,0
@@ -23,3 +24,4 @@ season,week,baseline,championship_path,playoff_path,graveyard
 2026,10,modern,16,12,4
 2026,11,modern,18,8,6
 2026,12,modern,18,6,8
+2026,13,modern,18,7,7

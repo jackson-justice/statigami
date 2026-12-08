@@ -83,3 +83,5 @@ season,week,team,baseline,games_played,record,outcome,losses,from_tier,to_tier,m
 2026,12,NYJ,modern,12,4-8,W,8,Graveyard,Playoff Path,left Graveyard,threshold stepped up,6,8
 2026,12,TB,full,11,3-8,L,8,Playoff Path,Graveyard,entered Graveyard,loss,5,7
 2026,12,TB,modern,11,3-8,L,8,Playoff Path,Graveyard,entered Graveyard,loss,5,7
+2026,13,TB,full,12,4-8,W,8,Graveyard,Playoff Path,left Graveyard,threshold stepped up,6,8
+2026,13,TB,modern,12,4-8,W,8,Graveyard,Playoff Path,left Graveyard,threshold stepped up,6,8
