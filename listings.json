@@ -1,13 +1,13 @@
 [
   {
-    "listing": "/articles.html",
+    "listing": "/index.html",
     "items": [
       "/articles/nfl-graveyard.html",
       "/articles/national-tight-ends-day.html"
     ]
   },
   {
-    "listing": "/index.html",
+    "listing": "/articles.html",
     "items": [
       "/articles/nfl-graveyard.html",
       "/articles/national-tight-ends-day.html"
