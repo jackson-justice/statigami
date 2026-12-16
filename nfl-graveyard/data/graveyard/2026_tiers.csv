@@ -415,3 +415,35 @@ season,week,team,is_bye,opponent,home_away,outcome,games_played,wins,losses,ties
 2026,13,TB,FALSE,LAC,home,W,12,4,8,0,4-8,4,6,8,Playoff Path,Graveyard,left Graveyard,threshold stepped up,0,1,6,8,Playoff Path,Graveyard,left Graveyard,threshold stepped up,0,1,FALSE,NA,NA,NA,NA
 2026,13,TEN,FALSE,WAS,home,W,12,2,10,0,2-10,-103,6,8,Graveyard,Graveyard,none,NA,2,6,6,8,Graveyard,Graveyard,none,NA,2,7,FALSE,NA,NA,NA,NA
 2026,13,WAS,FALSE,TEN,away,L,12,5,6,1,5-6-1,-22,6,8,Championship Path,Championship Path,none,NA,-2,3,6,8,Championship Path,Championship Path,none,NA,-2,3,FALSE,NA,NA,FALSE,FALSE
+2026,14,ARI,TRUE,NA,NA,NA,13,4,9,0,4-9,-141,6,8,Graveyard,Graveyard,none,NA,1,4,6,8,Graveyard,Graveyard,none,NA,1,4,FALSE,NA,NA,NA,NA
+2026,14,ATL,FALSE,CLE,away,L,13,3,10,0,3-10,-93,6,8,Graveyard,Graveyard,none,NA,2,3,6,8,Graveyard,Graveyard,none,NA,2,3,FALSE,NA,NA,NA,NA
+2026,14,BAL,FALSE,TB,home,L,13,4,9,0,4-9,-56,6,8,Graveyard,Playoff Path,entered Graveyard,loss,1,1,6,8,Graveyard,Playoff Path,entered Graveyard,loss,1,1,FALSE,NA,NA,NA,NA
+2026,14,BUF,FALSE,GB,away,W,13,11,2,0,11-2,109,6,8,Championship Path,Championship Path,none,NA,-6,14,6,8,Championship Path,Championship Path,none,NA,-6,14,FALSE,NA,NA,FALSE,FALSE
+2026,14,CAR,FALSE,NO,home,W,13,7,6,0,7-6,7,6,8,Championship Path,Championship Path,none,NA,-2,4,6,8,Championship Path,Championship Path,none,NA,-2,4,FALSE,NA,NA,FALSE,FALSE
+2026,14,CHI,FALSE,MIA,away,W,13,11,2,0,11-2,93,6,8,Championship Path,Championship Path,none,NA,-6,14,6,8,Championship Path,Championship Path,none,NA,-6,14,FALSE,NA,NA,FALSE,FALSE
+2026,14,CIN,FALSE,KC,home,W,13,9,4,0,9-4,86,6,8,Championship Path,Championship Path,none,NA,-4,14,6,8,Championship Path,Championship Path,none,NA,-4,14,FALSE,NA,NA,FALSE,FALSE
+2026,14,CLE,FALSE,ATL,home,W,13,8,5,0,8-5,-4,6,8,Championship Path,Championship Path,none,NA,-3,14,6,8,Championship Path,Championship Path,none,NA,-3,14,FALSE,NA,NA,FALSE,FALSE
+2026,14,DAL,TRUE,NA,NA,NA,13,5,8,0,5-8,-2,6,8,Playoff Path,Playoff Path,none,NA,0,7,6,8,Playoff Path,Playoff Path,none,NA,0,7,FALSE,NA,NA,NA,NA
+2026,14,DEN,FALSE,NYJ,away,W,13,10,3,0,10-3,37,6,8,Championship Path,Championship Path,none,NA,-5,14,6,8,Championship Path,Championship Path,none,NA,-5,14,FALSE,NA,NA,FALSE,FALSE
+2026,14,DET,FALSE,TEN,home,W,13,10,3,0,10-3,79,6,8,Championship Path,Championship Path,none,NA,-5,14,6,8,Championship Path,Championship Path,none,NA,-5,14,FALSE,NA,NA,FALSE,FALSE
+2026,14,GB,FALSE,BUF,home,L,13,7,6,0,7-6,2,6,8,Championship Path,Championship Path,none,NA,-2,14,6,8,Championship Path,Championship Path,none,NA,-2,14,FALSE,NA,NA,FALSE,FALSE
+2026,14,HOU,FALSE,WAS,away,L,13,5,8,0,5-8,34,6,8,Playoff Path,Playoff Path,none,NA,0,12,6,8,Playoff Path,Playoff Path,none,NA,0,10,FALSE,NA,NA,NA,NA
+2026,14,IND,FALSE,PHI,away,W,13,4,9,0,4-9,-63,6,8,Graveyard,Graveyard,none,NA,1,4,6,8,Graveyard,Graveyard,none,NA,1,4,FALSE,NA,NA,NA,NA
+2026,14,JAX,FALSE,PIT,home,W,13,9,4,0,9-4,137,6,8,Championship Path,Championship Path,none,NA,-4,14,6,8,Championship Path,Championship Path,none,NA,-4,14,FALSE,NA,NA,FALSE,FALSE
+2026,14,KC,FALSE,CIN,away,L,13,9,4,0,9-4,102,6,8,Championship Path,Championship Path,none,NA,-4,14,6,8,Championship Path,Championship Path,none,NA,-4,14,FALSE,NA,NA,FALSE,FALSE
+2026,14,LA,FALSE,SF,away,L,13,7,6,0,7-6,52,6,8,Championship Path,Championship Path,none,NA,-2,8,6,8,Championship Path,Championship Path,none,NA,-2,8,FALSE,NA,NA,FALSE,FALSE
+2026,14,LAC,FALSE,LV,away,W,13,2,11,0,2-11,-108,6,8,Graveyard,Graveyard,none,NA,3,10,6,8,Graveyard,Graveyard,none,NA,3,11,FALSE,NA,NA,NA,NA
+2026,14,LV,FALSE,LAC,home,L,13,5,8,0,5-8,-72,6,8,Playoff Path,Playoff Path,none,NA,0,6,6,8,Playoff Path,Playoff Path,none,NA,0,6,FALSE,NA,NA,NA,NA
+2026,14,MIA,FALSE,CHI,home,L,13,1,12,0,1-12,-141,6,8,Graveyard,Graveyard,none,NA,4,6,6,8,Graveyard,Graveyard,none,NA,4,7,FALSE,NA,NA,NA,NA
+2026,14,MIN,FALSE,NE,away,W,13,10,3,0,10-3,53,6,8,Championship Path,Championship Path,none,NA,-5,14,6,8,Championship Path,Championship Path,none,NA,-5,14,FALSE,NA,NA,FALSE,FALSE
+2026,14,NE,FALSE,MIN,home,L,13,7,6,0,7-6,5,6,8,Championship Path,Championship Path,none,NA,-2,14,6,8,Championship Path,Championship Path,none,NA,-2,14,FALSE,NA,NA,FALSE,FALSE
+2026,14,NO,FALSE,CAR,away,L,13,3,10,0,3-10,-82,6,8,Graveyard,Graveyard,none,NA,2,3,6,8,Graveyard,Graveyard,none,NA,2,3,FALSE,NA,NA,NA,NA
+2026,14,NYG,FALSE,SEA,away,L,13,7,5,1,7-5-1,-22,6,8,Championship Path,Championship Path,none,NA,-3,14,6,8,Championship Path,Championship Path,none,NA,-3,14,FALSE,NA,NA,FALSE,FALSE
+2026,14,NYJ,FALSE,DEN,home,L,13,4,9,0,4-9,-48,6,8,Graveyard,Playoff Path,entered Graveyard,loss,1,1,6,8,Graveyard,Playoff Path,entered Graveyard,loss,1,1,FALSE,NA,NA,NA,NA
+2026,14,PHI,FALSE,IND,home,L,13,4,9,0,4-9,-97,6,8,Graveyard,Playoff Path,entered Graveyard,loss,1,1,6,8,Graveyard,Playoff Path,entered Graveyard,loss,1,1,FALSE,NA,NA,NA,NA
+2026,14,PIT,FALSE,JAX,away,L,13,8,5,0,8-5,20,6,8,Championship Path,Championship Path,none,NA,-3,14,6,8,Championship Path,Championship Path,none,NA,-3,14,FALSE,NA,NA,FALSE,FALSE
+2026,14,SEA,FALSE,NYG,home,W,13,8,5,0,8-5,99,6,8,Championship Path,Championship Path,none,NA,-3,14,6,8,Championship Path,Championship Path,none,NA,-3,14,FALSE,NA,NA,FALSE,FALSE
+2026,14,SF,FALSE,LA,home,W,13,12,1,0,12-1,138,6,8,Championship Path,Championship Path,none,NA,-7,14,6,8,Championship Path,Championship Path,none,NA,-7,14,FALSE,NA,NA,FALSE,FALSE
+2026,14,TB,FALSE,BAL,away,W,13,5,8,0,5-8,5,6,8,Playoff Path,Playoff Path,none,NA,0,2,6,8,Playoff Path,Playoff Path,none,NA,0,2,FALSE,NA,NA,NA,NA
+2026,14,TEN,FALSE,DET,away,L,13,2,11,0,2-11,-110,6,8,Graveyard,Graveyard,none,NA,3,7,6,8,Graveyard,Graveyard,none,NA,3,8,FALSE,NA,NA,NA,NA
+2026,14,WAS,FALSE,HOU,home,W,13,6,6,1,6-6-1,-19,6,8,Championship Path,Championship Path,none,NA,-2,4,6,8,Championship Path,Championship Path,none,NA,-2,4,FALSE,NA,NA,FALSE,FALSE
